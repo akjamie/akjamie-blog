@@ -1,6 +1,6 @@
 ---
 layout:      post
-title:       "How LLMs Work: An End-to-End Guide from Pre-training to Prediction"
+title:       "How LLMs Work: From Pre-training to Prediction"
 description: "A deep dive into the complete lifecycle of a Large Language Model, from pre-training and fine-tuning to the inner workings of the decoder-only transformer architecture during inference."
 date:        "2026-02-25"
 author:      "Jamie Zhang"

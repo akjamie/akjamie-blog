@@ -1,6 +1,6 @@
 ---
 layout:      post
-title:       "The Complete Guide to Building Agentic AI Systems: From Basics to Production"
+title:       "Building Production Agentic AI: Patterns, Evals, and Architecture Trade-offs"
 date:        "2025-12-11"
 author:      "Jamie Zhang"
 tags:        ["Agentic AI", "LLM", "AI Agents", "Tool Use", "Multi-Agent Systems", "Prompt Engineering"]
@@ -10,7 +10,7 @@ image:       "/img/ai-01.jpg"
 keywords:   ["agentic ai", "llm agents", "ai workflows", "prompt engineering", "tool calling", "function calling", "multi-agent systems", "ai evaluation", "error analysis", "production ai"]
 ---
 
-# The Complete Guide to Building Agentic AI Systems: From Basics to Production
+# Building Production Agentic AI: Patterns, Evals, and Architecture Trade-offs
 
 ## Why This Guide Matters
 
