@@ -54,7 +54,7 @@ params:
   algolia_apiKey: "98c6934dd39cfb1bacb02e525062e7de"
   
   # Sidebar settings
-  sidebar_about_description: "Senior Software Engineer, Open source enthusiast, PMP, Scrum master"
+  sidebar_about_description: "Staff Engineer, Tech Lead, AI Engineer, Open source enthusiast, PMP, Scrum Master"
   sidebar_avatar: "img/20190713213835-3.jpg"      # Use absolute URL, since it's used in both `/` and `/about/`
 
   featured_tags: true 
