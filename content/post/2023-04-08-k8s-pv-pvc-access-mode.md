@@ -6,7 +6,7 @@ description: "A local volume represents a mounted local storage device such as a
 Local volumes can only be used as a statically created PersistentVolume. Dynamic provisioning is not supported."
 date:        "2023-04-08"
 author:      "Jamie Zhang"
-image:       "/img/background-10.jpg"
+image: "/img/banner-cloud.jpg"
 tags:        ["Kubernetes"]
 categories:  ["Cloud" ]
 ---

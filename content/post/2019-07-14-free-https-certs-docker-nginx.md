@@ -6,7 +6,7 @@ excerpt: ""
 description: "介绍用如何使用Let's Encrypt's Certbot生成CA证书，并配置在nginx中保护站点"
 date: 2019-07-14 18:30:05
 author: "Jamie Zhang"
-image: "/img/background-02.jpg"
+image: "/img/banner-others.jpg"
 tags:
      - Docker
      - Let’s Encrypt

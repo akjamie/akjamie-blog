@@ -7,7 +7,7 @@ author: "Jamie Zhang"
 tags: ["Agentic AI", "Open Source", "Self-Hosted LLM", "MiniMax", "WeChat Integration"]
 categories: ["AI"]
 description: "An in-depth technical exploration of OpenClaw, an open-source agent runtime. We examine its hub-and-spoke architecture, gateway control plane, and the networking challenges of deploying agentic systems within enterprise VM environments."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 keywords: ["openclaw", "ai agent", "self-hosted", "agentic architecture", "minimax m2.7", "wechat bot", "vmware networking", "clash proxy"]
 ---
 

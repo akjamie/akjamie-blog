@@ -5,7 +5,7 @@ subtitle:    "A Comprehensive Guide to Attention Mechanisms and How They Power L
 description: "Learn how Transformer architecture works with clear explanations and visual diagrams. Understand the core concepts behind modern AI models like GPT-4 and GPT-5."
 date:        "2025-08-31"
 author:     "Jamie Zhang"
-image:       "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 tags:        ["LLM", "Transformer", "Machine Learning", "Deep Learning", "Attention Mechanism"]
 categories:  ["AI"]
 ---

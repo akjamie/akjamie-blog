@@ -5,7 +5,7 @@ subtitle:    "Deploy K8S dashboard with TLS enabled and Cluster Admin role user 
 description: "Deploy K8S dashboard with TLS enabled"
 date:        "2022-04-12"
 author:      "Jamie Zhang"
-image:       "/img/background-10.jpg"
+image: "/img/banner-cloud.jpg"
 tags:        ["Kubernetes", "DevOps"]
 categories:  ["Cloud" ]
 ---

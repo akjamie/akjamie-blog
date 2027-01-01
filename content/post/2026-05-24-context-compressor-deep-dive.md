@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Hermes", "Context Compression", "Agentic AI", "Summarization", "LLM Agents"]
 categories: ["AI"]
 description: "Staff-engineer-level notes on agent/context_compressor.py: how Hermes preserves task continuity when a long-running agent outgrows the model context window, and what the implementation teaches about summarization, compression, and failure-tolerant agent design."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 keywords: ["Context Compressor", "context window", "compaction", "active task anchoring", "tool sanitization", "multimodal budgeting"]
 ---
 

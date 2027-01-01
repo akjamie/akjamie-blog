@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Agentic SDLC", "AI Agents", "Code Review", "Anthropic", "System Design", "DevOps"]
 categories: ["AI"]
 description: "Borrowing lessons from Anthropic's code review architecture to scale the Dual-PR model into an adaptive 'auto' mode that balances safety with developer speed."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # Scaling Agentic SDLC: Designing an Adaptive Auto Mode for Autonomous Coding

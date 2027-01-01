@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Hermes", "CLI", "Agentic AI", "TUI", "Plugin System"]
 categories: ["AI"]
 description: "A Staff-Engineer-level study of the Hermes Agent command-line interface — from filesystem layout to REPL internals, model selection to plugin extensibility, and the design patterns that make it production-grade."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 keywords: ["Hermes Agent", "CLI", "TUI", "command line interface", "React Ink", "argparse", "slash commands"]
 ---
 

@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Agentic SDLC", "AI Agents", "Code Review", "Software Engineering", "OpenSpec", "TDD", "Spec-Driven Development"]
 categories: ["AI"]
 description: "Why pairing AI-first coding with Spec-Driven Development (SDD) breaks down when autonomous agents enter execution loops, and how I built a Git-anchored Dual-PR SDLC engine to govern delivery."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # From AI-First + SDD to Agentic SDLC: Building a Dual-PR Governance Engine for Autonomous Coding

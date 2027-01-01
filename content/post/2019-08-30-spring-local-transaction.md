@@ -5,7 +5,7 @@ subtitle:    "Local Transaction"
 description: "Spring Transaction 之 Local Transaction实现原理"
 date:        2019-08-30
 author:      "Jamie Zhang"
-image:       "/img/background-03.jpg"
+image: "/img/banner-microservice.jpg"
 tags:        ["Spring", "Transaction Management"]
 categories:  ["Microservice" ]
 ---

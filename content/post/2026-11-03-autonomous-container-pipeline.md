@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Agentic SDLC", "AI Agents", "Docker", "Containers", "Architecture", "Autonomous Pipeline"]
 categories: ["AI"]
 description: "How I finalized the architecture for running autonomous coding agents in isolated non-root containers with '3+1' stage execution and autonomous PR review triage."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # Beyond the IDE: Running Autonomous Agentic SDLC in Isolated Containers

@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["agents", "architecture", "multi-agent", "handoffs", "llm", "system-design", "anthropic"]
 categories: ["AI"]
 description: "Self-declaration is not an optional enhancement to Handoffs — it's what makes Handoffs a coherent pattern. A conversation with Claude uncovered the design principle that every multi-agent framework tutorial quietly skips."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # The Self-Declaration Principle: Why Handoffs Only Works When Agents Know Their Own Edges

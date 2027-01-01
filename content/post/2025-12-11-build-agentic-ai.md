@@ -6,7 +6,7 @@ author:      "Jamie Zhang"
 tags:        ["Agentic AI", "LLM", "AI Agents", "Tool Use", "Multi-Agent Systems", "Prompt Engineering"]
 categories:  ["AI"]
 description: "Master the art of building production-ready agentic AI systems with reflection patterns, tool use, planning, and multi-agent collaboration. A comprehensive guide covering evaluation strategies, error analysis, and optimization techniques."
-image:       "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 keywords:   ["agentic ai", "llm agents", "ai workflows", "prompt engineering", "tool calling", "function calling", "multi-agent systems", "ai evaluation", "error analysis", "production ai"]
 ---
 

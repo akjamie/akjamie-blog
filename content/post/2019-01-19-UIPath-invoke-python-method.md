@@ -6,7 +6,7 @@ excerpt: ""
 description: "simple demostration about how to implement python script invocation in UIPath"
 date: 2019-01-19 12:10:27
 author: "Jamie Zhang"
-image: "/img/background-03.jpg"
+image: "/img/banner-others.jpg"
 tags:
     - Python
     - UIPath

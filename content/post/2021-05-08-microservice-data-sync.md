@@ -5,7 +5,7 @@ subtitle:    "Data sync between systems"
 description: "To mark down a batch data sync accross system solution"
 date:        "2021-05-08"
 author:      "Jamie Zhang"
-image:       "/img/background-05.jpg"
+image: "/img/banner-microservice.jpg"
 tags:        ["Microservice", "Batch"]
 categories:  ["Microservice" ]
 ---

@@ -5,7 +5,7 @@ subtitle:    ""
 description: "Experience sharing"
 date:        "2021-03-09"
 author:      "Jamie Zhang"
-image:       "/img/background-06.jpg"
+image: "/img/banner-cloud.jpg"
 tags:        ["GCP", "Certificate"]
 categories:  ["Cloud"]
 ---

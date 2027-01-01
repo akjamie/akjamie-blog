@@ -5,7 +5,7 @@ subtitle:    ""
 description: "For windows demostration only."
 date:        "2024-06-15"
 author:     "Jamie Zhang"
-image:       "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 tags:        ["LLM", "iGPU"]
 categories:  ["AI" ]
 ---

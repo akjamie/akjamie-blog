@@ -3,7 +3,7 @@ title: "Inside Claude Code: The Architecture of a Production-Grade System Prompt
 date: "2026-05-07"
 author: "Jamie Zhang"
 tags: ["Claude Code", "Prompt Engineering", "LLM Agents", "Staff Engineer", "Prompt Caching"]
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 keywords: ["Claude Code", "Prompt Engineering", "LLM Agents", "Staff Engineer", "Prompt Caching"]
 categories: ["AI"]
 description: "A deep dive into Claude Code's prompt architecture — how it uses modular design, strict caching boundaries, and negative constraints to build a production-grade agentic system."

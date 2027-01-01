@@ -5,7 +5,7 @@ subtitle:    "Mongodb Series - NoSQL(NoSQL = Not Only SQL)"
 description: "Mongodb 基本操作 - Insert/Find/Update/Remove"
 date:        2020-09-05
 author:      "Jamie Zhang"
-image:       "img/background-08.jpg"
+image: "/img/banner-nosql.jpg"
 tags:        ["NoSQL", "Mongo"]
 categories:  ["NoSQL" ]
 ---

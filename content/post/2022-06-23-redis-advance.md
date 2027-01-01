@@ -5,7 +5,7 @@ date: "2022-06-23"
 subtitle: "Redis advanced knowledge"
 description: "Redis进阶知识总结"
 author: "Jamie Zhang"
-image: "/img/background-05.jpg"
+image: "/img/banner-nosql.jpg"
 tags: 
     - Redis
     - NoSQL

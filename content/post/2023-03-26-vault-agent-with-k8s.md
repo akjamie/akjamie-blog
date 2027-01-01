@@ -8,7 +8,7 @@ Agent which could be leveraged to automatically inject the secrets from vault in
 pattern."
 date:        "2023-03-26"
 author:      "Jamie"
-image:       "/img/background-01.jpg"
+image: "/img/banner-cloud.jpg"
 tags:        ["Vault", "Kubernetes"]
 categories:  ["Cloud" ]
 ---

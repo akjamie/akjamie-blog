@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Hermes", "Agentic AI", "LLM Agents", "Tools", "Deep Dive"]
 categories: ["AI"]
 description: "Staff-engineer-level notes for senior AI engineers designing and implementing production agents. Written after reading run_agent.py, model_tools.py, toolsets.py, agent/, and tools/ in full."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 keywords: ["Hermes Agent", "run_agent.py", "tool registration", "agent loop", "parallel tool execution", "credential pool", "nous research"]
 ---
 

@@ -6,7 +6,7 @@ subtitle: "Redis foundation"
 excerpt: ""
 description: "redis 基础知识"
 author: "Jamie Zhang"
-image: "/img/background-05.jpg"
+image: "/img/banner-nosql.jpg"
 tags: 
     - Redis
     - NoSQL

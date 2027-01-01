@@ -5,7 +5,7 @@ subtitle:    "Run Spring boot application on local K8s cluster"
 description: "to run a cloud config service which built using spring boot cloud config"
 date:        2020-11-29
 author:      "Jamie Zhang"
-image:       "/img/background-03.jpg"
+image: "/img/banner-microservice.jpg"
 tags:        ["Spring Cloud", "K8S"]
 categories:  ["Microservice"]
 ---

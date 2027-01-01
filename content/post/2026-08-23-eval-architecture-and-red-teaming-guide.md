@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["agents", "evaluation", "red-teaming", "security", "owasp", "multi-agent", "code-review", "llm", "system-design"]
 categories: ["AI"]
 description: "How to upgrade an AI Agent from a 'working prototype' to an empirical, production-grade review system with OWASP 2026 Agentic Security defenses."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # 🧠 Building Eval Literacy & Red-Teaming for Multi-Agent AI Code Review

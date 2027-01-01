@@ -5,7 +5,7 @@ date: "2022-06-28"
 subtitle: "Redis basic knowledge - Master/slave replication"
 description: "Redis主从复制"
 author: "Jamie Zhang"
-image: "/img/background-05.jpg"
+image: "/img/banner-nosql.jpg"
 tags: ["Redis", "NoSQL", "K8S"]
 categories: [ NoSQL ]
 ---

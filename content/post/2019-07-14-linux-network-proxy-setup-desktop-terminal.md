@@ -6,7 +6,7 @@ subtitle: "setup network proxy on aws(free tier is enough)"
 excerpt: ""
 description: "Using Shadowsocks+proxychain to build network proxy for personal learning purpose"
 author: "Jamie Zhang"
-image: "/img/background-01.jpg"
+image: "/img/banner-others.jpg"
 tags:
      - Shadowsocks
      - Proxychain

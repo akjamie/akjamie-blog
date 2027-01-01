@@ -5,7 +5,7 @@ subtitle:    "gcp network connections - VPC peering/VPN - poc"
 description: "gcp network connections - VPC peering/VPN - poc"
 date:        2020-09-07
 author: "Jamie Zhang"
-image: "/img/background-06.jpg"
+image: "/img/banner-cloud.jpg"
 categories: [ Cloud ]
 ---
 

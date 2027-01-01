@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Hermes", "Exception Handling", "LLM APIs", "Resilience", "Agentic AI"]
 categories: ["AI"]
 description: "A deep dive into agent/auxiliary_client.py from Hermes Agent. Written for engineers building production agentic applications who need to go beyond 'catch Exception and retry.'"
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 keywords: ["exception handling", "billing error", "rate limit error", "connection timeout", "provider fallback", "unsupported parameter"]
 ---
 

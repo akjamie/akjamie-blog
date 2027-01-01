@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Agentic AI", "LLM", "AI Agents", "Tool Use"]
 categories: ["AI"]
 description: "A Staff Engineer's deep-dive into Claude Code's source code — the architectural patterns, trust boundaries, and self-healing mechanisms that make a production CLI agent work."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 keywords: ["Claude Code", "AI agent architecture", "LangGraph", "tool orchestration", "agentic AI", "Zod schema", "MCP"]
 ---
 

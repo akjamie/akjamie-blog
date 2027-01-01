@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Evaluation", "Eval Loop", "Game Bot", "Bot Tuning", "Deterministic Testing", "Engineering"]
 categories: ["AI"]
 description: "What two real rounds of testing a Guandan card-game bot taught me about building evaluation loops, catching broken metrics, handling sampling noise, and finding production wiring bugs."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # How to Actually Evaluate a Game Bot: Lessons from Two 600-Hand Stress Tests

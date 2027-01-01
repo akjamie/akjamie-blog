@@ -5,7 +5,7 @@ date: "2022-07-09"
 subtitle: "Redis basic knowledge - Redis cluster - Part I"
 description: "Redis 集群"
 author: "Jamie Zhang"
-image: "/img/background-05.jpg"
+image: "/img/banner-nosql.jpg"
 tags: ["Redis", "NoSQL"]
 categories: [ NoSQL ]
 ---

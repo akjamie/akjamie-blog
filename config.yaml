@@ -33,7 +33,7 @@ markup:
       unsafe: true
       
 params:
-  header_image: "img/header-03.png"
+  header_image: "img/header-ai-odyssey-2027.jpg"
   SEOTitle: "The curious developer's ODYSSEY"
   description: "Jamie, Staff Engineer, Open source enthusiast, PMP, Scrum master"
   keyword: >-

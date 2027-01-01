@@ -4,7 +4,7 @@ title:       "The Architectural Evolution of the Java Platform: A Comprehensive 
 description: "A comprehensive technical analysis of Java's architectural evolution from versions 8 to 25, featuring detailed feature comparisons, code examples, architectural insights, and impact on enterprise application design for senior engineers and solution architects."
 date:        "2026-01-04"
 author:      "Jamie Zhang"
-image:       "/img/header-01.jpg"
+image: "/img/banner-java.jpg"
 tags:        ["JDK", "Java", "JEP", "Architecture"]
 categories:  ["Java"]
 ---

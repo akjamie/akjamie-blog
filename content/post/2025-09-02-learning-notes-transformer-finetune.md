@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["LLM", "Transformer", "Fine-tune", "AI"]
 categories: ["AI"]
 description: "A beginner-friendly guide to fine-tuning transformer models, including practical steps, tips, and common pitfalls."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # Fine-Tuning Transformer Models: A Beginner's Guide

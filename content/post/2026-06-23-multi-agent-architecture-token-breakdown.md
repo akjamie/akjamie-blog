@@ -5,7 +5,7 @@ date: 2026-06-23
 description: "A companion to LangChain's 'Choosing the Right Multi-Agent Architecture' — full sequence diagrams and call-by-call token math for Skills, Handoffs, and Router, not just Subagents."
 categories: [AI]
 tags: [agents, architecture, llm, multi-agent]
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # Multi-Agent Architectures: The Diagrams the Numbers Are Hiding

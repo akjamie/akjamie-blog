@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Agentic SDLC", "AI Agents", "SDD", "Governance", "Engineering Leadership"]
 categories: ["AI"]
 description: "An honest look at which parts of Spec-Driven Development modern models and IDE agents already handle—and the three safety problems an external harness still needs to solve."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # When Models Build SDD Inside, What Is Left for an External Governance Harness?

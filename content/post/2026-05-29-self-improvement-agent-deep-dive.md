@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Hermes", "Self-Improvement", "Durable Skills", "Procedural Memory", "Agentic AI"]
 categories: ["AI"]
 description: "Staff-engineer-level notes on Hermes Agent's procedural self-improvement loop: how the runtime turns solved problems, user corrections, and hard-won debugging paths into durable skills without interrupting the foreground task."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 keywords: ["self-improvement agent", "procedural memory", "skills creation", "curator", "background review", "provenance"]
 ---
 

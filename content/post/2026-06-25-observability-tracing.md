@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Spring Boot", "OpenTelemetry", "Micrometer", "Tracing", "Langfuse", "DeepSeek", "LLM Observability"]
 categories: ["AI"]
 description: "A staff-engineer-level reference on trace collection, data masking, and fallback handling using Spring Boot 4.1, Micrometer, and OpenTelemetry to Langfuse."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # Observability & Trace Collection — Engineering Reference

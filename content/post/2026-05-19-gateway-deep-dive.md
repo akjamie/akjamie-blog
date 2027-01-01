@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Hermes", "Gateway", "Agentic AI", "Messaging Platforms", "asyncio"]
 categories: ["AI"]
 description: "A Staff-Engineer-level study of the Hermes Agent messaging gateway — from process lifecycle to platform adapters, session management to streaming delivery, and the design patterns that make it production-grade across 15+ messaging platforms."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 keywords: ["Hermes Gateway", "asyncio", "Telegram adapter", "Discord adapter", "Slack adapter", "messaging platform", "stream consumer", "graceful shutdown"]
 ---
 

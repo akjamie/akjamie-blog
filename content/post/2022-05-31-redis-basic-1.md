@@ -5,7 +5,7 @@ date: 2022-05-30
 subtitle: "Redis foundation - II"
 description: "Redis基础知识回顾"
 author: "Jamie Zhang"
-image: "/img/background-05.jpg"
+image: "/img/banner-nosql.jpg"
 tags: 
     - Redis
     - NoSQL

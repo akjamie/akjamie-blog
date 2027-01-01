@@ -6,7 +6,7 @@ author: "Jamie Zhang"
 tags: ["Agentic SDLC", "AI Agents", "Postmortem", "Engineering Governance", "Code Review"]
 categories: ["AI"]
 description: "Real bugs, timing logs, and simple fixes from using my own Agentic SDLC CLI on a full-stack game project—with plain-English explanations."
-image: "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 ---
 
 # Dogfooding Agentic SDLC: Why a 28-Minute AI Pipeline Spent 82 Seconds Writing Code

@@ -5,7 +5,7 @@ subtitle:    "Liquibase helps teams track, version, and deploy database schema a
 description: "Adopt liquibase to manage the SQL script changes & deployment"
 date:        2019-10-20
 author:      "Jamie Zhang"
-image:       "/img/background-06.jpg"
+image: "/img/banner-others.jpg"
 tags:        ["Liquibase", "Database migration"]
 categories:  ["Others" ]
 draft: true

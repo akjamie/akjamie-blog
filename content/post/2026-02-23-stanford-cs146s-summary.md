@@ -4,7 +4,7 @@ title:       "Stanford CS146S: The Modern Software Developer — A Complete Cour
 description: "A deep dive into Stanford's CS146S, exploring the shift to AI-native engineering, coding agents, defensive prompting, and the future of software operations."
 date:        "2026-02-23"
 author:      "Jamie Zhang"
-image:       "/img/ai-01.jpg"
+image: "/img/banner-ai.jpg"
 tags:        ["AI", "Software Development", "LLM", "Agents", "Stanford", "Engineering Leadership"]
 categories:  ["AI"]
 ---

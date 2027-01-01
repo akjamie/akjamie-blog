@@ -5,7 +5,7 @@ subtitle:    "Global Transaction"
 description: "Spring Transaction 之 JTA事务管理"
 date:        2019-08-31
 author:      "Jamie Zhang"
-image:       "/img/background-03.jpg"
+image: "/img/banner-microservice.jpg"
 tags:        ["Spring", "Transaction Management"]
 categories:  ["Microservice" ]
 ---

@@ -6,7 +6,7 @@ subtitle: ""
 excerpt: ""
 description: "spring batch 批处理poc"
 author: "Jamie Zhang"
-image: "/img/background-03.jpg"
+image: "/img/banner-microservice.jpg"
 tags:
      - Spring Batch
 categories: [ Microservice ]

@@ -6,7 +6,7 @@ subtitle: "(1st) Demo Overview"
 excerpt: ""
 description: "通过一个demo，来综合运用spring cloud系列技术"
 author: "Jamie Zhang"
-image: "/img/background-05.jpg"
+image: "/img/banner-microservice.jpg"
 tags:
      - Spring Cloud
      - Spring Boot

@@ -6,7 +6,7 @@ subtitle: "Notes taken during studying spring data series - overview"
 excerpt: ""
 description: ""
 author: "Jamie Zhang"
-image: "/img/background-01.jpg"
+image: "/img/banner-microservice.jpg"
 tags:
      - Spring Data
      - JPA
