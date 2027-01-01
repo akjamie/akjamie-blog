@@ -11,6 +11,18 @@ image: "/img/ai-01.jpg"
 
 # Beyond the IDE: Running Autonomous Agentic SDLC in Isolated Containers
 
+> **Status Update (2027-01): Design Only / Deferred — Not Implemented**
+>
+> I intentionally chose **not** to build `asdlc run --container` after evaluating the real implementation cost and dogfooding `agentic-sdlc` locally ([lessons learned here](/post/2027-01-01-dogfooding-agentic-sdlc-lessons/)). The core reason is simple: **the container infrastructure complexity massively outweighed the value of SDD and the harness itself.**
+>
+> 1. **Too much accidental complexity (diminishing returns)**: Moving an agent loop into Docker pulls in a pile of hard infra problems that have nothing to do with spec-driven development: container networking and proxy configuration, copying/forwarding credentials safely (Git tokens and AI CLI auth), host-vs-container UID/GID permission conflicts, safely syncing *uncommitted* changes back to the host without breaking ownership/readability, and live progress tracking across the container boundary.
+> 2. **Git worktrees already cover the real isolation need**: Isolated `.asdlc/worktrees/` and read-only review worktrees prevent branch and working-tree contamination directly on the host—without any Docker bind-mount or credential-copying burden.
+> 3. **Dogfooding confirmed the real bottleneck was elsewhere**: Timing logs showed 94% of runtime went to review latency (`26m55s` of `28m32s`) and full-repo tests—something a container would not speed up at all.
+>
+> The architecture below remains as a reference design, and I may revisit it only if the maintenance cost becomes genuinely justified.
+>
+> **核心结论**：容器方案暂时不做了，不是架构写不出来，而是**得不偿失**——网络/代理、凭证拷贝、宿主机权限冲突、未提交改动回写和跨边界进度 tracking 的复杂度远超 SDD 和 harness 本身；`git worktree` 已用极低成本解决核心隔离需求。
+
 In [Part 1](https://akjamie.github.io/post/2026-11-01-agentic-sdlc-dual-pr-governance/) and [Part 2](https://akjamie.github.io/post/2026-11-02-adaptive-governance-and-auto-mode/), I shared the governance rules that keep AI coding agents on track: Dual-PR Spec-First contracts and the adaptive L0–L3 `auto` mode.
 
 However, one practical problem remained: **everything still runs on the developer's laptop**.
